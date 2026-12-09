@@ -1,0 +1,15 @@
+{
+  // Playwright compiles TypeScript itself. This file is for your editor
+  // and for `npm run typecheck`, which catches type errors before running tests.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,              // Strict type checking: catches mistakes early
+    "noEmit": true,              // Only check types, don't produce .js files
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "tests/**/*.ts", "playwright.config.ts"]
+}

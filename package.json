@@ -1,0 +1,24 @@
+{
+  "name": "playwright-toolshop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Learning project: a Playwright + TypeScript test framework for the Toolshop demo site",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:api": "playwright test --project=api",
+    "test:ui-mode": "playwright test --ui",
+    "test:headed": "playwright test --headed --project=chromium",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://practicesoftwaretesting.com",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "10.6.0",
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.20.7",
+    "dotenv": "17.4.2",
+    "typescript": "5.9.3"
+  }
+}
