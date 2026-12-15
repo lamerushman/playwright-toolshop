@@ -1,5 +1,7 @@
 # Playwright Toolshop: Test Automation Framework
 
+[![Playwright tests](https://github.com/lamerushman/playwright-toolshop/actions/workflows/playwright.yml/badge.svg?branch=main)](https://github.com/lamerushman/playwright-toolshop/actions/workflows/playwright.yml)
+
 A UI and API test automation framework built with **Playwright** and **TypeScript**
 for the [Toolshop](https://practicesoftwaretesting.com) demo web shop,
 running in **GitHub Actions**.
@@ -39,7 +41,7 @@ scenario ID from that document (e.g. `LOG-01`), so each test traces back to a ri
 
 ## Getting started
 
-Requirements: [Node.js](https://nodejs.org) 20 or newer, and Git.
+Requirements: [Node.js](https://nodejs.org) 22 or newer, and Git.
 
 ```bash
 npm install
@@ -70,6 +72,9 @@ cp .env.example .env
 - **API for test data**: tests set up data through the API and verify behaviour in the UI.
 - **Tags**: `@smoke` runs on every pull request; the full suite runs on `main` and nightly.
 - **No fixed waits**: Playwright's auto-waiting and web-first assertions only.
+
+## CI runs against a Docker copy of the Toolshop
+Because ClaudFlare blocks every run from Github
 
 ## Learning roadmap
 

@@ -19,6 +19,7 @@
     "@playwright/test": "1.63.0",
     "@types/node": "22.20.7",
     "dotenv": "17.4.2",
+    "tsx": "^4.23.16",
     "typescript": "5.9.3"
   }
 }
