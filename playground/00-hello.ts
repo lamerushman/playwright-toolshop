@@ -1,2 +1,2 @@
-const name: string = 'Toolshop';
-console.log(`Hello ${name}!`);
+const projectName: string = 442;
+console.log(`Hello ${projectName}!`);
